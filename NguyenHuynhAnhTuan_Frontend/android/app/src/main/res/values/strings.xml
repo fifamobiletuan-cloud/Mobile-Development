@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">NguyenHuynhAnhTuan_Frontend</string>
+    <string name="facebook_app_id">1293545726228376</string>
+    <string name="fb_login_protocol_scheme">fb1293545726228376</string>
+    <string name="facebook_client_token">28f47760cc58955a833a0c4f5e8c599e</string>
+</resources>

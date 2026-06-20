@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "842110523478",
+    "project_id": "dangnhapdangkyapp",
+    "storage_bucket": "dangnhapdangkyapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:842110523478:android:9d77b1503b0bc5760843f7",
+        "android_client_info": {
+          "package_name": "com.anhtuan.dangnhapdangky"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "842110523478-9gnj39d9ajdnv9t2jc0lokrm15ujn10q.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anhtuan.dangnhapdangky",
+            "certificate_hash": "fa20f3851b7e843320bd1d5b08f680afd946d384"
+          }
+        },
+        {
+          "client_id": "842110523478-0t8bdiiomputk4ccikcksiogfuvq98ff.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBUSAfEraRcWh2mNjpgA129bwY4RyIp_ds"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "842110523478-0t8bdiiomputk4ccikcksiogfuvq98ff.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

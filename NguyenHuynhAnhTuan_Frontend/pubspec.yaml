@@ -1,0 +1,60 @@
+name: NguyenHuynhAnhTuan_Frontend
+description: "A new Flutter project."
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.2
+  google_sign_in: ^6.2.1       # ← thêm
+  flutter_facebook_auth: ^7.1.1 # ← thêm
+  http: ^1.2.1                  # ← thêm
+  cached_network_image: ^3.4.1
+  google_generative_ai: ^0.4.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/mens_hoodie.png
+    - assets/images/google_icon.png
+    - assets/images/facebook_icon.png
+    - assets/images/mc.png
+    - assets/images/visa.png
+    - assets/images/FedEx.jpg
+    - assets/images/USPS.png
+    - assets/images/DHL.png
+    - assets/images/success_woman.png
+    - assets/images/shopping_bags.png
+    - assets/images/shoes/Sneakers/
+    - assets/images/shoes/Running_Shoes/
+    - assets/images/shoes/Casual_Shoes/
+    - assets/images/shoes/Loafers/
+    - assets/images/shoes/Sandals/
+    - assets/images/shoes/Heels/
+    - assets/images/shoes/Boots/
+    - assets/images/shoes/Flats/
+    - assets/images/shoes/Sports_Shoes/
+    - assets/images/shoes/Slip_On_Shoes/
+    - assets/images/Accessories/Bags/
+    - assets/images/Accessories/Backpacks/
+    - assets/images/Accessories/Wallets/
+    - assets/images/Accessories/Belts/
+    - assets/images/Accessories/Hats/
+    - assets/images/Accessories/Scarves/
+    - assets/images/Accessories/Jewelry/
+    - assets/images/Accessories/Sunglasses/
+    - assets/images/Accessories/Watches/
+    - assets/images/Accessories/Hair_Accessories/
